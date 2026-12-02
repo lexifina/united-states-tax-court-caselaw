@@ -1,7 +1,7 @@
 # US case law: the United States Tax Court
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is
-the case law of the United States Tax Court, which global-law reads at `united-states/tax-court/caselaw/`.
+the case law of the United States Tax Court, which global-law reads at `united-states/federal/tax-court/caselaw/`.
 
 The Tax Court's opinions from its own case system, DAWSON, as a git history: one file per decision, one commit per
 decision, dated the day it was filed. 13,888 decisions from 1986-06-26: 340 T.C. opinions, 8,899 memorandum opinions (T.C. Memo.), 2,788 summary opinions, 1,861 bench opinions.
